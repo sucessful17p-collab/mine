@@ -1,0 +1,9 @@
+node_modules/
+.gradle/
+.idea/
+android-companion/build/
+android-companion/app/build/
+android-companion/local.properties
+*.iml
+.DS_Store
+Thumbs.db
